@@ -63,15 +63,35 @@ const svNetwork=(()=>{
   if(!/^\/api\/(schedule(?:\?region=[a-z]+)?|preferences|news|admin)$/.test(path))throw Error('path')
   await ready
   const before=epoch,first=active,control=path==='/api/admin'&&!!JSON.parse(opts.body).action
+  if(path.startsWith('/api/schedule')){
+   const stop=new AbortController(),cancel=()=>stop.abort()
+   if(opts.signal?.aborted)throw Error('cancelled')
+   opts.signal?.addEventListener('abort',cancel,{once:true})
+   let resume,timer
+   const delay=new Promise(resolve=>{resume=resolve;timer=setTimeout(resolve,1500)})
+   async function read(i){
+    const r=await send(i,path,{...opts,signal:stop.signal},10000)
+    const reg=path.split('=')[1]||'pl',raw=await r.json()
+    if(!r.ok||(raw.region||'pl')!==reg||!UA.normalize(reg,raw).fact.data[days[0]/1000]?.['GPV'+queue])throw Error('missing data')
+    return {i,r}
+   }
+   try{
+    const primary=read(first).catch(e=>{resume();throw e})
+    const {i,r}=await Promise.any([primary,delay.then(()=>read(1-first))])
+    if(!stop.signal.aborted)select(i)
+    return r
+   }catch(e){
+    if(!stop.signal.aborted&&epoch===before)disconnected()
+    throw e
+   }finally{
+    clearTimeout(timer);cancel();opts.signal?.removeEventListener('abort',cancel)
+   }
+  }
   for(const i of [first,1-first]){
    if(opts.signal?.aborted)throw Error('cancelled')
    try{
-    const r=await send(i,path,opts,control?8000:path.startsWith('/api/schedule')?5300:3500)
+    const r=await send(i,path,opts,control?8000:3500)
     if(!r.ok)return r
-    if(path.startsWith('/api/schedule')){
-     const reg=path.split('=')[1]||'pl',raw=await r.json()
-     if((raw.region||'pl')!==reg||!UA.normalize(reg,raw).fact.data[days[0]/1000]?.['GPV'+queue])throw Error('missing data')
-    }
     if(epoch===before||i!==first)select(i)
     return r
    }catch(e){

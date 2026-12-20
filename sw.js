@@ -1,5 +1,5 @@
-const scope=new URL(self.registration.scope).pathname,prefix='svitlo-static-'+scope+'-',key=prefix+'7.2'
-const assets=['/launch.js?v=7.2','/','/style.css','/mobile.css','/admin.css?v=7.2','/five.css?v=7.2','/svitlo.css?v=7.2','/manifest.webmanifest','/battery.png','/archive.json','/river.webp',...['regions','picker','app','locale','data','admin','profile','plus','five','svitlo'].map(x=>'/'+x+'.js?v=7.2'),...['latin','cyrillic'].flatMap(sub=>[500,700,800].map(n=>'/manrope-'+sub+'-'+n+'-normal.woff2'))]
+const scope=new URL(self.registration.scope).pathname,prefix='svitlo-static-'+scope+'-',key=prefix+'7.2.1'
+const assets=['/launch.js?v=7.2.1','/','/style.css','/mobile.css','/admin.css?v=7.2','/five.css?v=7.2','/svitlo.css?v=7.2','/manifest.webmanifest','/battery.png','/archive.json','/river.webp',...['regions','picker','app','locale','data','admin','profile','plus','five','svitlo'].map(x=>'/'+x+'.js?v=7.2'),...['latin','cyrillic'].flatMap(sub=>[500,700,800].map(n=>'/manrope-'+sub+'-'+n+'-normal.woff2'))]
 self.addEventListener('install',e=>e.waitUntil(caches.open(key).then(c=>c.addAll(assets.map(x=>scope+x.slice(1)))).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil((async()=>{
  for(const id of await caches.keys())if(id.startsWith(prefix)&&id!==key)await caches.delete(id)
