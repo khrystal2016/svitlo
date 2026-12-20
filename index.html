@@ -1,0 +1,248 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><title>Svitlo</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css"><link rel="stylesheet" href="admin.css?v=7.2"><link rel="stylesheet" href="five.css?v=7.2"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./battery.png"><link rel="stylesheet" href="svitlo.css?v=7.2"></head>
+<body><svg style="display:none"><symbol id="i-zap" viewBox="0 0 24 24">
+  <path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z" />
+</symbol>
+
+<symbol id="i-clock-3" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6h4" />
+</symbol>
+
+<symbol id="i-calendar-days" viewBox="0 0 24 24">
+  <path d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M8 13h.01" />
+  <path d="M12 13h.01" />
+  <path d="M16 13h.01" />
+  <path d="M8 17h.01" />
+  <path d="M12 17h.01" />
+  <path d="M16 17h.01" />
+</symbol>
+
+<symbol id="i-history" viewBox="0 0 24 24">
+  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+  <path d="M12 7v5l4 2" />
+</symbol>
+
+<symbol id="i-settings-2" viewBox="0 0 24 24">
+  <path d="M14 17H5" />
+  <path d="M19 7h-9" />
+  <circle cx="17" cy="17" r="3" />
+  <circle cx="7" cy="7" r="3" />
+</symbol>
+
+<symbol id="i-bell" viewBox="0 0 24 24">
+  <path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" />
+</symbol>
+
+<symbol id="i-map-pin" viewBox="0 0 24 24">
+  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" />
+</symbol>
+
+<symbol id="i-chevron-right" viewBox="0 0 24 24">
+  <path d="m9 18 6-6-6-6" />
+</symbol>
+
+<symbol id="i-chevron-down" viewBox="0 0 24 24">
+  <path d="m6 9 6 6 6-6" />
+</symbol>
+
+<symbol id="i-sun" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</symbol>
+
+<symbol id="i-moon" viewBox="0 0 24 24">
+  <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
+</symbol>
+
+<symbol id="i-power" viewBox="0 0 24 24">
+  <path d="M12 2v10" />
+  <path d="M18.4 6.6a9 9 0 1 1-12.77.04" />
+</symbol>
+
+<symbol id="i-power-off" viewBox="0 0 24 24">
+  <path d="M18.36 6.64A9 9 0 0 1 20.77 15" />
+  <path d="M6.16 6.16a9 9 0 1 0 12.68 12.68" />
+  <path d="M12 2v4" />
+  <path d="m2 2 20 20" />
+</symbol>
+
+<symbol id="i-x" viewBox="0 0 24 24">
+  <path d="M18 6 6 18" />
+  <path d="m6 6 12 12" />
+</symbol>
+
+<symbol id="i-check" viewBox="0 0 24 24">
+  <path d="M20 6 9 17l-5-5" />
+</symbol>
+
+<symbol id="i-timer" viewBox="0 0 24 24">
+  <line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" />
+</symbol>
+
+<symbol id="i-circle-play" viewBox="0 0 24 24">
+  <path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z" />
+  <circle cx="12" cy="12" r="10" />
+</symbol>
+
+<symbol id="i-pause" viewBox="0 0 24 24">
+  <rect x="14" y="3" width="5" height="18" rx="1" />
+  <rect x="5" y="3" width="5" height="18" rx="1" />
+</symbol>
+
+<symbol id="i-rotate-ccw" viewBox="0 0 24 24">
+  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+</symbol>
+
+<symbol id="i-arrow-right" viewBox="0 0 24 24">
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</symbol>
+
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</symbol>
+
+<symbol id="i-arrow-down-right" viewBox="0 0 24 24">
+  <path d="m7 7 10 10" />
+  <path d="M17 7v10H7" />
+</symbol>
+
+<symbol id="i-info" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 16v-4" />
+  <path d="M12 8h.01" />
+</symbol>
+
+<symbol id="i-sliders-horizontal" viewBox="0 0 24 24">
+  <path d="M10 5H3" />
+  <path d="M12 19H3" />
+  <path d="M14 3v4" />
+  <path d="M16 17v4" />
+  <path d="M21 12h-9" />
+  <path d="M21 19h-5" />
+  <path d="M21 5h-7" />
+  <path d="M8 10v4" />
+  <path d="M8 12H3" />
+</symbol>
+
+<symbol id="i-sparkles" viewBox="0 0 24 24">
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</symbol>
+
+<symbol id="i-clapperboard" viewBox="0 0 24 24">
+  <path d="m12.296 3.464 3.02 3.956" />
+  <path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z" />
+  <path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+  <path d="m6.18 5.276 3.1 3.899" />
+</symbol>
+
+<symbol id="i-gamepad-2" viewBox="0 0 24 24">
+  <line x1="6" x2="10" y1="11" y2="11" />
+  <line x1="8" x2="8" y1="9" y2="13" />
+  <line x1="15" x2="15.01" y1="12" y2="12" />
+  <line x1="18" x2="18.01" y1="10" y2="10" />
+  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5" />
+</symbol>
+
+<symbol id="i-coffee" viewBox="0 0 24 24">
+  <path d="M10 2v2" />
+  <path d="M14 2v2" />
+  <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" />
+  <path d="M6 2v2" />
+</symbol>
+
+<symbol id="i-alarm-clock" viewBox="0 0 24 24">
+  <circle cx="12" cy="13" r="8" />
+  <path d="M12 9v4l2 2" />
+  <path d="M5 3 2 6" />
+  <path d="m22 6-3-3" />
+  <path d="M6.38 18.7 4 21" />
+  <path d="M17.64 18.67 20 21" />
+</symbol>
+
+<symbol id="i-sunrise" viewBox="0 0 24 24">
+  <path d="M12 3v6" />
+  <path d="M16 17a4 4 0 0 0-8 0" />
+  <path d="m19.07 9.93-1.41 1.41" />
+  <path d="M2 17h2" />
+  <path d="M20 17h2" />
+  <path d="M22 21H2" />
+  <path d="m4.93 9.93 1.41 1.41" />
+  <path d="m9 6 3-3 3 3" />
+</symbol>
+
+<symbol id="i-circle-help" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="10" />
+  <path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5" />
+  <path d="M12 17h.01" />
+</symbol>
+
+</svg>
+<header><div class="wrap bar"><button class="logo" data-go="home"><img src="battery.png" width="34" height="34" alt="">Svitlo</button><nav id="nav"></nav><div class="tools"><button class="demo" data-go="refresh" aria-label="Обновить график"><svg><use href="#i-rotate-ccw"/></svg>Обновить</button><button class="round" data-go="alerts" aria-label="Напоминания"><svg><use href="#i-bell"/></svg></button></div></div></header>
+<style>
+#svLaunch{position:fixed;inset:0;z-index:999999;display:grid;place-content:center;justify-items:center;gap:12px;color:#fbfaff;background:radial-gradient(ellipse 75% 48% at 50% 43%,#39296b55,transparent),#101018;transition:opacity .24s;font:600 14px Manrope,system-ui}
+#svLaunch.svDone{opacity:0;pointer-events:none}
+#svLaunch strong{font-size:32px;font-weight:800;letter-spacing:-1.4px}
+#svLaunch small{display:block;color:#c7bfe2;font-size:14px}
+#svLaunch svg{width:85px;height:85px;filter:drop-shadow(0 8px 22px #8c62ef50)}
+#svLaunch i{width:120px;height:4px;background:#ffffff16;overflow:hidden;border-radius:9px;margin-top:12px}
+#svLaunch i:after{content:"";display:block;width:50%;height:100%;background:#bca1ff;border-radius:9px;animation:svLoad 1.05s ease-in-out infinite alternate}
+@keyframes svLoad{to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){#svLaunch i:after{animation:none;width:100%}}
+#svStatus:not([hidden]){display:flex;align-items:center;gap:12px;justify-content:space-between;padding:12px 16px;margin-top:8px;background:var(--soft);border-radius:16px;font:600 13px Manrope,system-ui}
+#svRetry{border-radius:12px;background:var(--accent);color:var(--bg);padding:11px;font-weight:700}
+#svRetry:disabled{opacity:.55}
+</style>
+<div id="svLaunch" role="status">
+<svg viewBox="0 0 96 96" aria-hidden="true"><defs><linearGradient id="svGlow" x2="0.8" y2="1"><stop stop-color="#d1bbff"/><stop offset="1" stop-color="#8151fa"/></linearGradient></defs><rect width="96" height="96" rx="29" fill="url(#svGlow)"/><rect x="16" y="30" width="59" height="36" rx="10" stroke="white" stroke-width="5" fill="none"/><path d="M83 43v10" stroke="white" stroke-width="5" stroke-linecap="round"/><path fill="#fff" d="M51 34 33 51h11l-4 12 19-18H48Z"/></svg>
+<strong>Svitlo</strong><small>Перевіряємо з’єднання…</small><i></i>
+</div>
+<div class="wrap"><div id="svStatus" hidden><span></span><button id="svRetry" type="button"></button></div></div>
+<script>setTimeout(()=>document.getElementById('svLaunch')?.remove(),8500)</script>
+<script src="launch.js?v=7.2"></script>
+<main class="wrap" id="main"><div role="status" style="padding:24px;background:#211e37;color:white;border-radius:18px">⚡ Svitlo · Завантаження…<p>Довго чекаєш? Надішли /today у чаті @svetgraphicbot.</p><a href="" style="color:#d2c4ff">Спробувати ще раз</a></div></main>
+<dialog id="modal" aria-labelledby="dialogtitle"></dialog><div id="toast" role="status"></div>
+<script>
+(()=>{
+ const files=["locale.js?v=7.2","profile.js?v=7.2","regions.js?v=7.2","picker.js?v=7.2","plus.js?v=7.2","data.js?v=7.2","five.js?v=7.2","svitlo.js?v=7.2","app.js?v=7.2","admin.js?v=7.2"]
+ for(const src of files){const el=document.createElement('link');el.rel='preload';el.as='script';el.href=src;document.head.append(el)}
+ let started=false
+ function boot(){
+  if(started)return
+  started=true
+  window.svitloTG=window.Telegram?.WebApp
+  if(!window.svitloTG?.initData&&location.hash.includes('tgWebAppData=')){
+   const note=document.createElement('div')
+   note.textContent='Telegram недоступний · налаштування лише на пристрої. '
+   const a=document.createElement('a');a.href='';a.textContent='Повторити';a.style.color='inherit'
+   note.append(a);document.body.prepend(note)
+  }
+  for(const src of files){const tag=document.createElement('script');tag.async=false;tag.src=src;document.head.append(tag)}
+ }
+ const sdk=document.createElement('script')
+ sdk.onload=sdk.onerror=boot;sdk.src="https://telegram.org/js/telegram-web-app.js?65"
+ document.head.append(sdk);setTimeout(boot,3000)
+})()
+</script></body></html>
+

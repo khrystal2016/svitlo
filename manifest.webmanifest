@@ -1,0 +1,28 @@
+{
+  "name": "Svitlo • Україна",
+  "short_name": "Svitlo",
+  "id": "./",
+  "lang": "uk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101018",
+  "theme_color": "#191337",
+  "icons": [
+    {
+      "src": "./battery.png",
+      "type": "image/png",
+      "sizes": "1254x1254"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Графік",
+      "url": "./"
+    },
+    {
+      "name": "Мої адреси",
+      "url": "./?tab=places"
+    }
+  ]
+}

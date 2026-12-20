@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Svitlo · Перевірка</title>
+<style>body{background:#101018;color:#faf9ff;font:16px/1.55 system-ui;margin:9vh auto;padding:0 20px;max-width:520px}h1{font-size:24px}article{padding:18px;border:1px solid #ffffff12;border-radius:20px;margin:14px 0;background:#1c1a2a}b{color:#bfaeff}p{margin:6px 0 0}a{color:#c7b3ff;margin-right:20px}.success{color:#7cf5bb}.warn{color:#ffbd95}</style>
+<h1>⚡ Svitlo · Перевірка</h1>
+<article><b>Cloudflare</b><p>Перевіряємо…</p></article>
+<article><b>Netlify</b><p>Перевіряємо…</p></article>
+<div>Перевірка бази, зв’язку з ботом і графіка Полтавщини. Обліковий запис Telegram не потрібен.</div><br>
+<a href="./">Відкрити Svitlo</a><a href="./check.html">Перевірити ще раз</a>
+<script>
+const get=async url=>{
+ const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),14000)
+ try{const r=await fetch(url,{credentials:'omit',cache:'no-store',redirect:'error',signal:ctl.signal})
+ if(!r.ok)throw Error();return await r.json()}finally{clearTimeout(timer)}
+}
+;['https://svetgraphic.pages.dev','https://courageous-jalebi-eed41f.netlify.app'].forEach(async (host,i)=>{
+ const p=document.querySelectorAll('article p')[i]
+ const [a,b]=await Promise.allSettled([get(host+'/api/health'),get(host+'/api/schedule')])
+ const hours=Object.values(b.value?.fact?.data||{}).some(d=>Object.keys(d?.['GPV3.2']||{}).length>=24)
+ const ok=a.value?.database==='ok'
+ p.className=ok&&hours&&a.value.bot==='online'?'success':'warn'
+ p.textContent=(ok?'База ✓':'База недоступна')+' · '+(hours?'Графік ✓':'Графік недоступний')+' · '+(a.value?.bot==='online'?'Бот онлайн':'Зв’язок із ботом не підтверджено')
+})
+</script></html>

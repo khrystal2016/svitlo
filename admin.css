@@ -1,0 +1,25 @@
+.adminView{max-width:910px;margin:auto}.adminHero{margin:22px 0 16px;padding:26px 30px;border-radius:22px;background:linear-gradient(100deg,#141430 6%,#141332b0 52%,#100a2650),url(river.webp) center 55%/cover;color:white}.adminHero h2{font-size:clamp(24px,4vw,36px);margin:22px 0 6px}.adminHero p,.adminHero span{font-size:14px;color:#eeeaff}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}.metric{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 14px}.metric strong{font-size:29px}.metric small{grid-column:1/-1;font-size:14px}.adminView button svg{margin-right:7px}.adminView button:disabled{opacity:.55;cursor:wait}.week{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;margin:22px 0 12px}.column{height:114px;background:var(--soft);display:flex;align-items:flex-end;border-radius:8px;margin:6px auto;width:70%}.column i{width:100%;background:linear-gradient(#b59aff,#8058db);border-radius:8px}.week small{font-size:12px}.groupBar{display:grid;grid-template-columns:34px 1fr 42px;gap:9px;align-items:center;margin:12px 0;font-size:14px}.groupBar b{text-align:right}.owner nav button{padding:10px 12px}
+@media(max-width:1100px){.owner nav button{font-size:13px;padding:8px 5px}.owner .demo{font-size:0;gap:0}}
+@media(max-width:940px){.owner nav button{font-size:12px;padding:8px 4px}.owner nav{gap:0}.owner nav svg{width:18px}.metric{padding:12px}.owner .tools{gap:1px}}
+@media(max-width:700px){.owner nav{overflow-x:auto;justify-content:space-between}.owner nav button{font-size:clamp(10px,2.5vw,12px);padding:8px 2px;min-width:50px}.adminView h1{font-size:20px}.metrics{grid-template-columns:repeat(2,1fr);gap:9px}.adminHero{padding:18px}.adminHero span{font-size:12px;text-align:right}.adminView .actions{display:grid;grid-template-columns:1fr}.adminView .action{font-size:14px;padding:12px}.week small{font-size:11px}.week{gap:2px}.adminHero .status{white-space:nowrap}.adminView>.flex .action{font-size:0}.adminView>.flex svg{margin:0}}
+
+
+#nav button{white-space:nowrap;overflow-wrap:normal;line-height:1.25}
+#nav .shortLabel{display:none}
+@media(max-width:1199px){
+ #nav .longLabel{display:none}
+ #nav .shortLabel{display:block}
+}
+@media(max-width:700px){
+ #nav{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;padding-inline:5px;overflow:visible}
+ #nav button{flex-direction:column;justify-content:center;min-width:0;gap:5px;font-size:clamp(10px,2.85vw,13px);padding:8px 0;border-radius:14px}
+ #nav button svg{width:20px;height:20px}
+ #nav button.active{background:var(--tag);color:var(--accent)}
+ #main{padding-bottom:calc(100px + var(--bottom))}
+}
+@media(max-height:500px) and (orientation:landscape) and (max-width:700px){
+ #nav .shortLabel{display:none}
+ #nav button{padding:10px 3px}
+}
+
+@media(min-width:1200px){.owner #nav button{padding-inline:6px;font-size:13px;gap:5px}}
